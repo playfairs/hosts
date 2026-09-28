@@ -24,7 +24,7 @@
           { path = "/Applications/equibop.app"; }
           { path = "/Applications/Telegram.app"; }
           { path = "/Applications/Steam.app"; }
-          { path = "/Volumes/BARRACUDA/Applications/Visual Studio Code.app"; }
+          { path = "${pkgs.vscode}/Applications/Visual Studio Code.app"; }
           { path = "${pkgs.gram}/Applications/Gram.app"; }
         ];
     };
