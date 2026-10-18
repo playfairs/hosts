@@ -21,11 +21,7 @@
         [
           { path = "/Applications/Helium.app"; }
           { path = "/Applications/Discord.app"; }
-          { path = "/Applications/equibop.app"; }
-          { path = "/Applications/Telegram.app"; }
-          { path = "/Applications/Steam.app"; }
           { path = "${pkgs.vscode}/Applications/Visual Studio Code.app"; }
-          { path = "${pkgs.gram}/Applications/Gram.app"; }
         ];
     };
     hostname = "playfairs";
