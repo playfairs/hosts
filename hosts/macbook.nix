@@ -1,50 +1,32 @@
 {
   development.scm = {
-    mercurial = {
-      enable = true;
-      defaultBranch = "main";
-      email = "identificationsucks@gmail.com";
-      username = "Invra";
-    };
     git = {
-      defaultBranch = "main";
-      email = "identificationsucks@gmail.com";
-      username = "Invra";
+      defaultBranch = "master";
+      email = "root@playfairs.cc";
+      username = "playfairs";
     };
     types = [
-      "GitLab"
       "GitHub"
+      "GitLab"
     ];
   };
-
   system = {
-    keyboard = {
-      normalise = true;
-      remapCapsToEscape = true;
-    };
     dock = {
-      autoHideDelay = 0.45;
+      autoHideDelay = 3;
+      size = 50;
       autohide = true;
-      orientation = "right";
-      size = 40;
+      orientation = "bottom";
       entries =
-        {
-          pkgs,
-          config ? { },
-        }:
+        { pkgs, ... }:
         [
-          { path = "/System/Applications/Apps.app"; }
-          { path = "${pkgs.zen}/Applications/Zen.app"; }
-          { path = "${config.home.homeDirectory}/Applications/Home Manager Apps/Discord.app"; }
-          { path = "${pkgs.ghostty-bin}/Applications/Ghostty.app"; }
+          { path = "/Applications/Helium.app"; }
         ];
     };
-    hostname = "NixOS";
-    timezone = "Australia/Sydney";
+    hostname = "playfairs";
   };
   user = {
-    displayName = "Invra";
-    initialPassword = "123456";
-    username = "invra";
+    displayName = "playfairs";
+    initialPassword = "root";
+    username = "playfairs";
   };
 }
