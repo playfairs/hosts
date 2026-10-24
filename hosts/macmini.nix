@@ -2,8 +2,8 @@
   development.scm = {
     git = {
       defaultBranch = "master";
-      email = "root@playfairs.cc";
-      username = "playfairs";
+      email = "repolishe@gmail.com";
+      username = "repolish";
     };
     types = [
       "GitHub"
