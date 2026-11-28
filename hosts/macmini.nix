@@ -19,7 +19,7 @@
       entries =
         { pkgs, ... }:
         [
-          { path = "/Applications/Evil Discprd.app"; }
+          { path = "/Applications/Discord.app"; }
           { path = "${pkgs.vscode}/Applications/Visual Studio Code.app"; }
         ];
     };
